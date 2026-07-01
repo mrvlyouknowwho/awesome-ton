@@ -248,6 +248,7 @@ A carefully curated collection of outstanding libraries, tools, services, protoc
 - [dton.io/graphql](https://dton.io/graphql) - GraphQL API for TON.
 - [tonapi.io](https://tonapi.io/) - Comprehensive API service.
 - [anton.tools](https://anton.tools/) - Analytics API tools.
+- [TON Jetton Risk API](https://github.com/mrvlyouknowwho/ton-jetton-risk-api) - Pay-per-call rug/honeypot risk screening for jettons (mint authority, holder concentration, liquidity, taxable transfers). Free trial.
 
 ---
 
